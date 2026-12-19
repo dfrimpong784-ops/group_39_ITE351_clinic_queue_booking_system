@@ -38,7 +38,7 @@ Later (out of scope for now):
 |Osei-wusu Jepther| @oseiwusujepther-1 | Project manager  |
 |                 |  | Lead developer   |
 |                       |      | Tester           |
-|                    |               | Documentation lead |
+|Derrick frimpong |dfrimpong784-ops | Documentation lead |
 
 ## Process model: Agile Scrum
 
