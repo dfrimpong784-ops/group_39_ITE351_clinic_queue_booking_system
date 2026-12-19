@@ -37,13 +37,8 @@ Later (out of scope for now):
 |------|--------|------------------|
 |Osei-wusu Jepther| @oseiwusujepther-1 | Project manager  |
 |                 |  | Lead developer   |
-<<<<<<< HEAD
-|                       |      | Tester           |
 |Derrick frimpong |dfrimpong784-ops | Documentation lead |
-=======
 |Hilda Kwakye     | hildakwakye         | Tester           |
-|                    |               | Documentation lead |
->>>>>>> 86a40c4c5c7ebce55b65a0c0baf7541f1fa65cd0
 
 ## Process model: Agile Scrum
 
